@@ -1081,3 +1081,7 @@ body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) :is(.notice,.shell-offline-banner):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { background: var(--entry-wash); color: var(--entry-ink); border-color: var(--entry-line); }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) .header:has(#sign-label:is([aria-label="Account"],[aria-label="खाता"],[aria-label="Owner view"],[aria-label="संचालक दृश्य"])):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { --nia-blue: var(--entry-blue); }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content .family-photo-camera:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { color: var(--entry-blue); }
+
+.live-signed-out{margin:0 0 16px;background:#fff;border:1px solid var(--nia-v2-color-line);border-radius:16px;overflow:hidden}
+.live-signed-out img,#content .live-signed-out img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:0}
+.live-signed-out figcaption{padding:12px;font-size:16px;font-weight:600;color:var(--nia-v2-color-ink)}

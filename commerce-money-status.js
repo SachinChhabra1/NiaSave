@@ -19,5 +19,15 @@ export function moneyStatusMarkup(source,{t,esc}){
   const operatorLine=source.kind==='shop'&&state==='reserved'
     ?`<small class="money-honesty-operator">${operator?`${esc(t('Held for pickup by'))} <strong>${esc(operator)}</strong>`:esc(t(source.record?.source==='niasave'?'Pickup operator not yet assigned':'We do not have a name for who hands you the bag.'))}</small>`
     :'';
-  return `<span class="money-honesty-wrap"><span class="money-honesty-chip" data-money-state="${state}" role="status">${esc(label)}</span>${operatorLine}</span>`;
+  return `<span class="money-honesty-wrap"><span class="money-honesty-chip" data-money-state="${state}" role="status">${esc(label)}</span>${moneyStepsMarkup(state,{t,esc})}${operatorLine}</span>`;
+}
+// Show the work: each step the Member's request has really passed, from the same derived state.
+// Never adds a step that has not happened; queued requests show no Central step as done.
+export function moneyStepsMarkup(state,{t,esc}){
+  if(state==='queued')return '';
+  const order=['requested','reserved','confirmed'];
+  const at=order.indexOf(state);
+  if(at<0)return '';
+  const words={requested:t('Requested'),reserved:t('Reserved'),confirmed:t('Confirmed')};
+  return `<ol class="money-steps" aria-hidden="true">${order.map((step,i)=>`<li data-step="${i<at?'done':i===at?'now':'next'}">${esc(words[step])}</li>`).join('')}</ol>`;
 }

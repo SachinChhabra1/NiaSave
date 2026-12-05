@@ -439,8 +439,11 @@ function liveDateBounds(){
   const today=real>=min&&real<=max?real:min;
   return {min,max,today,todayIsReal:today===real,week:weekMoveIn(min,max,today)};
 }
+// Signed out, Members cannot act on dates: show what a Nest looks like, never a dates error first.
+function liveSignedOutPicture(){return `<figure class="live-signed-out"><img src="/assets/nest-blr-demo.jpg" alt="" width="1586" height="992" loading="lazy"><figcaption>${esc(t('A safe place to stay near work'))}</figcaption></figure>`;}
 function liveDateForm(){
   const bounds=liveDateBounds();
+  if(!bounds&&!(account||owner.active||sessionExpired))return liveSignedOutPicture();
   if(!bounds){
     const placesAlreadyRetry=!nestData?.offers?.length&&(!navigator.onLine||(!cat&&shellReadFailed)||stayErrorKind(nestData?.error,{signedIn:Boolean(account||owner.active||sessionExpired)})==='network');
     const retry=placesAlreadyRetry?'':`<button type="button" class="primary" data-action="live">${t('Try again')}</button>`;

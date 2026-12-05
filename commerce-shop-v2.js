@@ -27,7 +27,7 @@ export function shopSourceCopy(owner){
     missing:'The list of things is not here.',empty:'No essentials are available to reserve for your location right now.',
     photo:'Photo not available',unit:'Unit price not recorded',
     categories:'These products have no category assigned.',
-    ranking:'Unit prices and lowest-price labels are not recorded. Products are shown without ranking.',
+    ranking:'',
     review:'Final price and availability are checked by NiaSave at review.',
   }:{
     heading:'Rice, atta, oil at low prices',loading:'Loading things to buy',ready:'List of things to buy',
@@ -116,12 +116,13 @@ export function shopCatalogueMarkup({catalogue,query='',aisle='',lang='en',state
   const tile=id=>{const rows=products.filter(p=>shopCategory(p)===id);const supplied=rows.find(p=>typeof p.photoUrl==='string'&&/^https:\/\//i.test(p.photoUrl));
     const lowest=rows.find(p=>shopUnit(p)?.lowest);
     const unit=lowest?shopUnit(lowest):null;
-    const note=unit?`${esc(t('From'))} ${esc(money(unit.price))} / ${esc(t(unit.unit==='kg'?'kg':'litre'))}`:esc(rows.length?t(copy.unit):t(noRows));
-    return `<button type="button" class="shop-category" data-action="open-aisle" data-id="${id}"><span class="shop-category-photo">${photoFor(supplied||{},id)}</span><strong>${esc(t(labels[id]))}</strong><small>${note}</small></button>`;};
+    // Members see a value line only when the source sends a lowest unit price; no system notes on tiles.
+    const note=unit?`${esc(t('From'))} ${esc(money(unit.price))} / ${esc(t(unit.unit==='kg'?'kg':'litre'))}`:'';
+    return `<button type="button" class="shop-category" data-action="open-aisle" data-id="${id}"><span class="shop-category-photo">${photoFor(supplied||{},id)}</span><strong>${esc(t(labels[id]))}</strong>${note?`<small>${note}</small>`:''}</button>`;};
   const other=products.filter(p=>shopCategory(p)==='other');
   const content=query.trim()?`<section aria-label="${esc(t('Search results'))}"><h2>${esc(t('Search results'))}</h2><div class="shop-item-grid">${visible.map(item).join('')||`<p>${esc(t('No matching products'))}</p>`}</div></section>`:
     category?`<section aria-label="${esc(t(labels[category]))}"><button type="button" data-action="close-aisle">${esc(t('All goods'))}</button><h2>${esc(t(labels[category]))}</h2><div class="shop-item-grid">${visible.map(item).join('')||`<p>${esc(t(noRows))}</p>`}</div></section>`:
     `<section aria-label="${esc(t('These goods'))}"><h2>${esc(t('These goods'))}</h2><div class="shop-category-grid">${SHOP_CATEGORY_IDS.map(tile).join('')}</div></section>${other.length?`<section aria-label="${esc(t('Other essentials'))}"><h2>${esc(t('Other essentials'))}</h2><p>${esc(t(copy.categories))}</p><div class="shop-item-grid">${other.map(item).join('')}</div></section>`:''}`;
-  const rank=state==='unavailable'?'':`<p class="shop-rank-note">${esc(t(copy.ranking))}</p>`;
+  const rank=state==='unavailable'||!copy.ranking?'':`<p class="shop-rank-note">${esc(t(copy.ranking))}</p>`;
   return `<section class="shop-v2"><header><h1>${esc(t('Shop'))}</h1><p>${esc(t(copy.heading))}</p></header><form id="save-search-form" class="shop-search" role="search"><label for="shop-query">${esc(t('Search for rice, oil, soap'))}</label><div><input id="shop-query" type="search" name="q" value="${esc(query)}" maxlength="40" placeholder="${esc(t('Search rice, oil, soap'))}"><button type="button" data-action="voice-search" aria-label="${esc(t('Search by voice'))}" title="${esc(t('Search by voice'))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg><span class="icon-word">${esc(t('Search by voice'))}</span></button><button type="submit">${esc(t('Search'))}</button></div></form><p class="shop-read-state" data-state="${esc(state)}" role="status">${esc(stateText[state]||stateText.unavailable)}</p>${rank}<div class="shop-layout"><div class="shop-catalogue">${content}</div><aside class="shop-bag-inline" aria-label="${esc(t('Bag'))}">${shownBag(bag,t,quiet)}</aside></div></section>`;
 }

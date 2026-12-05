@@ -118,6 +118,14 @@ body .member-shell #content,body.mesha-dark .member-shell #content{
 /* One acknowledgement chip across Shop, Live and Earn. */
 .money-honesty-wrap{display:inline-flex;flex-direction:column;align-items:flex-start;gap:var(--nia-v2-space-1);max-width:100%;min-width:0}
 .money-honesty-chip{display:inline-flex;align-items:center;min-height:32px;padding:4px var(--nia-v2-space-1);border-radius:var(--nia-v2-radius-pill);border:1px solid var(--nia-v2-color-line);background:var(--nia-v2-color-canvas);color:var(--nia-v2-color-live);font:600 var(--nia-v2-type-sm)/1.4 var(--nia-v2-font-sans);white-space:normal;text-align:left}
+.money-steps{list-style:none;margin:8px 0 0;padding:0;display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
+.money-steps li{display:inline-flex;align-items:center;gap:6px;color:#53616a}
+.money-steps li::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #a5b6d0;box-sizing:border-box}
+.money-steps li[data-step=done]{color:#172934}
+.money-steps li[data-step=done]::before{background:#0758d6;border-color:#0758d6}
+.money-steps li[data-step=now]{color:#0758d6;font-weight:700}
+.money-steps li[data-step=now]::before{border-color:#0758d6;box-shadow:inset 0 0 0 2px #fff;background:#0758d6}
+.money-steps li+li::after{content:none}
 .money-honesty-chip[data-money-state="reserved"]{border-color:var(--nia-v2-color-reserved);color:var(--nia-v2-color-reserved);background:var(--nia-v2-color-surface)}
 .money-honesty-chip[data-money-state="queued"]{border-style:dashed}
 .money-honesty-operator{color:var(--nia-v2-color-muted);font:400 var(--nia-v2-type-sm)/1.5 var(--nia-v2-font-sans);overflow-wrap:anywhere}

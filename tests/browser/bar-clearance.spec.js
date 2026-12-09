@@ -127,7 +127,7 @@ test('an empty help number opens Help and the pause line stays short', async ({p
   await expect(page.locator('.pause-note-line')).toHaveText('Booking starts soon. Call Nia for help.');
   await expect(page.locator('.home-dashboard')).not.toContainText('Getting your details');
   await expect(page.locator('#shell-greeting')).toBeHidden();
-  await expect(page.locator('header.header')).not.toContainText('Welcome to NiaSave');
+  await expect(page.locator('header.header')).not.toContainText('Welcome to Nia');
   await expect(page.locator('#sync-state')).toHaveText('Details did not load.');
   await expect(page.locator('header.header')).not.toContainText('Catalogue synced');
   await expect(page.locator('#content')).not.toContainText('Getting your details');
@@ -158,8 +158,8 @@ test('a ready Home shows the mockup lines without a welcome or sync line', async
   await expect(page.locator('.home-tile-shop img')).toHaveAttribute('src', /\/assets\/home-rice\.jpg$/);
   await expect(page.locator('#shell-greeting')).toBeHidden();
   await expect(page.locator('#sync-state')).toBeHidden();
-  await expect(page.locator('header.header')).not.toContainText('Welcome to NiaSave');
+  await expect(page.locator('header.header')).not.toContainText('Welcome to Nia');
   await expect(page.locator('header.header')).not.toContainText('Catalogue synced');
-  await expect(page.locator('.home-dashboard')).not.toContainText('Welcome to NiaSave');
+  await expect(page.locator('.home-dashboard')).not.toContainText('Welcome to Nia');
   await expect(page.locator('.home-dashboard')).not.toContainText('Catalogue synced');
 });

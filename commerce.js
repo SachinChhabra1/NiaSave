@@ -228,7 +228,7 @@ function renderShell(){
   const hideWelcome=(page==='earn'||page==='send')&&!owner.active&&!account;
   const greet=$('#shell-greeting');
   greet.hidden=homeQuiet||hideWelcome;
-  greet.textContent=homeQuiet||hideWelcome?'':(owner.active?t('Owner view','संचालक दृश्य'):account?t('Hello, Member','नमस्ते, सदस्य'):t('Welcome to NiaSave','नियासेव में स्वागत है'));
+  greet.textContent=homeQuiet||hideWelcome?'':(owner.active?t('Owner view','संचालक दृश्य'):account?t('Hello, Member','नमस्ते, सदस्य'):t('Welcome to Nia','निया में स्वागत है'));
   const sync=$('#sync-state');sync.dataset.state=state;const syncWord=homeQuiet?(shellReadFailed?t('Details did not load.'):''):(shellReadFailed&&state==='checking'?t('Details did not load.'):(labels[state]||t('Details did not load.')));sync.replaceChildren();if(syncWord){const syncText=document.createElement('span');syncText.className='sync-word';syncText.textContent=syncWord;sync.append(syncText);}sync.hidden=!syncWord;
   const heading=greet.closest('.shell-heading');if(heading)heading.hidden=homeQuiet&&!syncWord;
   const banner=$('#offline-banner');banner.hidden=online;
@@ -260,7 +260,7 @@ function nav(){
   $('#sign-label').classList.toggle('mesha-avatar',false);
   $('#sign-label').dataset.action='account';
   if(['account','orders'].includes(page))$('#sign-label').setAttribute('aria-current','page');else $('#sign-label').removeAttribute('aria-current');
-  $('.header .brand').setAttribute('aria-label',t('NiaSave home','नियासेव होम'));
+  $('.header .brand').setAttribute('aria-label',t('Nia home','निया होम'));
   document.documentElement.lang=lang;
   const theme=$('meta[name="theme-color"]');if(theme)theme.content='#F5F8FB';
   $('.skip').textContent=t('Skip to content','मुख्य सामग्री पर जाएँ');
@@ -304,7 +304,7 @@ function languagePicker(top=false){return `<label class="language-picker ${top?'
 function paintCallNia(){const current=document.getElementById('call-nia');if(!current)return;const wrap=document.createElement('div');wrap.innerHTML=callNiaMarkup({t,esc,icon,phone:NIA_HELP_PHONE,label:t('Call Nia'),className:'call-nia'});const next=wrap.firstElementChild;if(!next)return;next.id='call-nia';current.replaceWith(next);}
 function languageChip(){const current=languageOptions.find(l=>l.id===lang)||languageOptions[0];const globe='<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>';return `<button type="button" class="mesha-chip" data-action="language" aria-label="${t('Change language','भाषा बदलें')}">${globe}<span>${esc(current.label)}</span></button>`;}
 function languageButtons(){return `<div class="mesha-lang-list">${languageOptions.map(l=>`<button type="button" class="mesha-lang-btn" data-action="choose-lang" data-id="${l.id}" lang="${l.id}"><span lang="${l.id}">${l.label}</span></button>`).join('')}</div>`;}
-function languageCard(){return `<section class="mesha-lang" aria-labelledby="mesha-lang-title"><p class="mesha-wordmark">Nia<span>Save</span></p><div class="mesha-lang-sheet"><p class="mesha-kicker">${t('First step','पहला कदम')}</p><h1 id="mesha-lang-title">${t('Choose your language','अपनी भाषा चुनें')}</h1><p class="mesha-lang-keep">${t("We'll keep this for every screen. Change it anytime.",'यह हर स्क्रीन पर रहेगा। कभी भी बदलें।')}</p>${languageButtons()}<p class="mesha-lang-foot">${t('Look first. Log in only when you pay.','पहले देख लें। पैसे देते समय ही लॉग इन करें।')}</p><p class="mesha-lang-foot">${t('NiaSave brings living, work and everyday essentials together.','नियासेव रहने की जगह, काम और रोज़मर्रा का सामान एक साथ लाता है।')}</p></div></section>`;}
+function languageCard(){return `<section class="mesha-lang" aria-labelledby="mesha-lang-title"><p class="mesha-wordmark">Nia</p><div class="mesha-lang-sheet"><p class="mesha-kicker">${t('First step','पहला कदम')}</p><h1 id="mesha-lang-title">${t('Choose your language','अपनी भाषा चुनें')}</h1><p class="mesha-lang-keep">${t("We'll keep this for every screen. Change it anytime.",'यह हर स्क्रीन पर रहेगा। कभी भी बदलें।')}</p>${languageButtons()}<p class="mesha-lang-foot">${t('Look first. Log in only when you pay.','पहले देख लें। पैसे देते समय ही लॉग इन करें।')}</p><p class="mesha-lang-foot">${t('Nia brings living, work and everyday essentials together.','निया रहने की जगह, काम और रोज़मर्रा का सामान एक साथ लाता है।')}</p></div></section>`;}
 async function chooseLang(next){if(!validLanguage(next))return;try{await loadLanguage(next);lang=next;save('nia-language',lang);$('#dialog').close();render();}catch{toast(t('Language could not be loaded. Check your connection and try again.','भाषा लोड नहीं हुई। कनेक्शन जाँचकर फिर कोशिश करें।'));}}
 function footer(){return `<footer class="footer"><span>${t('Make leaving home worth it.','घर छोड़ना बेकार न जाए।')}</span><div class="footer-links"><a href="https://www.nia.one/">${t('Why Nia','निया क्यों')}</a><button class="quiet" data-action="help">${t('Help')}</button></div></footer>`;}
 function saveHero(){return `<button type="button" class="mesha-save-hero" data-action="shop-hero" aria-label="${t('Shop oils','तेल खरीदें')}"><span class="mesha-kicker">${t('Save')}</span><span class="mesha-save-title">${t('Keep more.','और रखें।')}</span><span class="mesha-save-sub">${t('Oil, soap, detergent. Member price.','तेल, साबुन, डिटर्जेंट। सदस्य कीमत।')}</span><span class="mesha-pill mesha-pill-solid">${t('Shop oils','तेल खरीदें')}</span><span class="mesha-save-still"><img src="/assets/oils-editorial-sheet.png" alt="" width="1200" height="800"></span></button>`;}
@@ -321,7 +321,7 @@ function accountLoginMarkup(){
   const phoneEntry=cat&&!cat.preview&&cat.memberAuth!=='passkey';
   const options={t,esc,phone:authPhone,passwordLink:usesPasswordAuth(cat),phoneLink:true,otpPrimary:otpIsPrimary(cat)};
   const screens={
-    phone:()=>({title:t('Log in to Niasave','नियासेव में लॉग इन करें'),body:phoneFormMarkup(options)}),
+    phone:()=>({title:t('Log in to Nia','निया में लॉग इन करें'),body:phoneFormMarkup(options)}),
     code:()=>({title:t('Enter your code','अपना कोड डालें'),body:verifyFormMarkup(options)}),
     'password-login':()=>({title:t('Log in'),body:passwordFormMarkup(options)}),
     password:()=>({title:t('Set your password','अपना पासवर्ड बनाएँ'),body:setPasswordFormMarkup({t})}),
@@ -330,7 +330,7 @@ function accountLoginMarkup(){
   const screen=screens[inlineAuth||'phone']();
   const title=screen.title;
   const body=phoneEntry?screen.body+entryLanguage():`<button class="primary" data-action="login">${t('Log in','लॉग इन')}</button>`;
-  return `<div class="account-brand" aria-label="NiaSave">Nia<span>Save</span></div><h2>${title}</h2><div id="account-auth">${body}</div><div class="account-entry-links"><button class="auth-text-link" data-action="owner-login">Owner access</button><button class="auth-text-link" data-action="help">${t('Contact your Nia team','अपनी निया टीम को फ़ोन करें')}</button></div>`;
+  return `<div class="account-brand" aria-label="Nia">Nia</div><h2>${title}</h2><div id="account-auth">${body}</div><div class="account-entry-links"><button class="auth-text-link" data-action="owner-login">Owner access</button><button class="auth-text-link" data-action="help">${t('Contact your Nia team','अपनी निया टीम को फ़ोन करें')}</button></div>`;
 }
 function show(title,body){
   if(!body.includes('data-auth-step=')||page!=='account'||account||owner.active)return showDialog(title,body);
@@ -379,12 +379,12 @@ async function finishPasskey(mode,setupToken){
   finally{busy=false;$('#dialog-body').removeAttribute('aria-busy');}
 }
 function entryLanguage(){return `<div class="entry-language">${languagePicker()}</div>`;}
-function showPhoneLogin(){challenge='';passwordToken='';pendingPassword='';authStep='phone';show(t('Log in to Niasave','नियासेव में लॉग इन करें'),phoneFormMarkup({t,esc,phone:authPhone,passwordLink:usesPasswordAuth(cat),otpPrimary:otpIsPrimary(cat)})+entryLanguage());}
+function showPhoneLogin(){challenge='';passwordToken='';pendingPassword='';authStep='phone';show(t('Log in to Nia','निया में लॉग इन करें'),phoneFormMarkup({t,esc,phone:authPhone,passwordLink:usesPasswordAuth(cat),otpPrimary:otpIsPrimary(cat)})+entryLanguage());}
 function showPasswordLogin(){authStep='password';show(t('Log in'),passwordFormMarkup({t,esc,phone:authPhone,phoneLink:true})+entryLanguage());}
 function login(){
   if(!cat)return show(t('Log in'),`<div class="stack"><p role="status">${esc(entryLoading?t('Loading…'):entryError||t('We could not complete that request. Please try again or ask your Nia team for help.'))}</p><button class="primary" data-action="entry-retry" ${entryLoading?'disabled':''}>${t('Try again','फिर कोशिश करें')}</button><button class="quiet" data-action="owner-login">Owner access</button></div>`);
   if(cat.memberAuth==='passkey')return show(t('Log in'),passkeyMarkup({t,setup:Boolean(passkeySetupToken)})+entryLanguage());
-  if(cat.preview)return show(t('Log in to Niasave','नियासेव में लॉग इन करें'),`<div class="stack"><p class="info">${t('Preview access. No real OTP, orders or payment.','प्रीव्यू एंट्री। असली OTP, ऑर्डर या भुगतान नहीं।')}</p><button class="primary" data-action="preview-login" data-id="member">${t('Continue as preview member','प्रीव्यू सदस्य के रूप में जारी रखें')}</button></div>`);
+  if(cat.preview)return show(t('Log in to Nia','निया में लॉग इन करें'),`<div class="stack"><p class="info">${t('Preview access. No real OTP, orders or payment.','प्रीव्यू एंट्री। असली OTP, ऑर्डर या भुगतान नहीं।')}</p><button class="primary" data-action="preview-login" data-id="member">${t('Continue as preview member','प्रीव्यू सदस्य के रूप में जारी रखें')}</button></div>`);
   if(authStep==='password'&&usesPasswordAuth(cat))return showPasswordLogin();
   if(usesPhoneOtpFlow(cat)||authStep==='phone')return showPhoneLogin();
   if(cat.memberAuth==='password')return showPasswordLogin();

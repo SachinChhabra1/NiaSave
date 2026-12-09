@@ -51,7 +51,7 @@ export default {
   "Nia health does not currently unlock a loan or set its price. Loan applications are not open yet.": "निया हेल्थ से अभी ऋण नहीं मिलता और उसकी कीमत तय नहीं होती। ऋण फॉर्म अभी शुरू नहीं हुए हैं।",
   "Back to NiaBooks": "नियाबुक्स पर वापस",
   "FREED Shield helps people report and escalate recovery-agent harassment.": "FREED Shield वसूली एजेंट के उत्पीड़न की शिकायत करने और उसे आगे बढ़ाने में मदद करता है।",
-  "Our referral connection is being set up. You can visit FREED directly now. NiaSave will not send your statement, score or contact details when you open this link.": "हमारा रेफ़रल कनेक्शन तैयार हो रहा है। अभी सीधे FREED पर जा सकते हैं। यह लिंक खोलने पर NiaSave आपका हिसाब, स्कोर या संपर्क जानकारी नहीं भेजेगा।",
+  "Our referral connection is being set up. You can visit FREED directly now. Nia will not send your statement, score or contact details when you open this link.": "हमारा रेफ़रल कनेक्शन तैयार हो रहा है। अभी सीधे FREED पर जा सकते हैं। यह लिंक खोलने पर Nia आपका हिसाब, स्कोर या संपर्क जानकारी नहीं भेजेगा।",
   "Keep the lender name, incident dates and any messages or call records ready. Share them directly with FREED only if you choose.": "ऋणदाता का नाम, घटना की तारीखें और संदेश या कॉल रिकॉर्ड तैयार रखें। अपनी इच्छा से ही सीधे FREED को साझा करें।",
   "Visit FREED Shield": "FREED Shield पर जाएँ",
   "Opens FREED’s website. No complaint has been submitted by Nia.": "FREED की वेबसाइट खुलेगी। निया ने कोई शिकायत जमा नहीं की है।",

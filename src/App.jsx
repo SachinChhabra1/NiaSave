@@ -40,7 +40,7 @@ function BottomNav({ active, onChange, t, desktopOnly = false }) {
     <nav className={`nia-save__nav${desktopOnly ? " nia-save__nav--desktop-only" : ""}`} aria-label="Member sections">
       <div className="nia-save__desktop-brand" aria-hidden="true">
         <span>N</span>
-        <div><strong>NiaSave</strong><small>Member essentials</small></div>
+        <div><strong>Nia</strong><small>Member essentials</small></div>
       </div>
       <p className="nia-save__desktop-nav-label">LESS</p>
       {tabs.map(([id, icon]) => (
@@ -112,7 +112,7 @@ function SaveShop({ catalog, bagCount, onBag, onAdd, onOpenProduct, onOpenSaving
     <div className="nia-save__screen nia-save__save-screen">
       <main className="nia-save__content nia-save__shop">
         <header className="nia-save__brand-bar">
-          <h1>NiaSave</h1>
+          <h1>Nia</h1>
           <div className="nia-save__brand-actions">
             <LanguageMenu language={language} onChange={onLanguage} t={t} />
             <button className="nia-save__shop-bag" onClick={onBag} aria-label={`${t.bag}, ${bagCount}`}>
@@ -121,7 +121,7 @@ function SaveShop({ catalog, bagCount, onBag, onAdd, onOpenProduct, onOpenSaving
             </button>
           </div>
         </header>
-        <section className="nia-save__promise" aria-label="Your NiaSave promise">
+        <section className="nia-save__promise" aria-label="Your Nia promise">
           <p><Icon name="location" size={22} /><span>{catalog.studioName} · {catalog.deliveryTime}</span></p>
           <p><Icon name="studio" size={22} /><span>{t.deliveredTo}</span></p>
           <button className="nia-save__weekly-progress" onClick={onOpenSavings}>

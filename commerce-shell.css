@@ -330,7 +330,7 @@ body .member-shell #content .shop-v2-canvas{max-width:720px;min-width:0;backgrou
 .earn-how-steps img[data-earn-step="2"]{object-position:center 40%}
 .earn-how-steps img[data-earn-step="3"]{object-position:center 30%}
 .earn-how-caption{display:flex;align-items:center;gap:10px;padding:12px;background:#fff}
-.earn-how-num{display:inline-flex;flex:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#18214A;color:#fff;font-size:16px;font-weight:600;line-height:1}
+.earn-how-num{display:inline-flex;flex:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#1F2A5C;color:#fff;font-size:16px;font-weight:600;line-height:1}
 /* PRD 4.2 says 17px/600 #17181C. The founder kept three sizes, so this caption is 16px. */
 .earn-how-line{display:block;min-width:0;padding:0;font-size:16px;font-weight:600;line-height:1.35;color:#17181C}
 .earn-how-actions,.send-example-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -391,7 +391,7 @@ body.mesha-dark{
   --nia-v2-color-primary:#1F2A5C;--nia-v2-color-surface:#fff;
   color:#17181C;background:#F4F4F1;
 }
-body.mesha-dark .header{--nia-blue:#18214A}
+body.mesha-dark .header{--nia-blue:#1F2A5C}
 body.mesha-dark .header .brand,body.mesha-dark header.header .brand-wordmark{color:#17181C}
 body.mesha-dark .member-shell #content{background:#fff;color:#17181C}
 body.mesha-dark .member-shell #content :is(h1,h2,h3){color:#17181C;letter-spacing:-0.007em}

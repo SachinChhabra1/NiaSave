@@ -1,15 +1,15 @@
 /* Apple Store light canvas. Loaded last. Design pass only. Payments stay off. */
 :root{
   --nia-canvas:#ffffff;
-  --nia-band:#f5f5f7;
-  --nia-ink:#1d1d1f;
-  --nia-muted:#6e6e73;
-  --nia-accent:#0066cc;
-  --nia-line:#d2d2d7;
+  --nia-band:#F4F4F1;
+  --nia-ink:#17181C;
+  --nia-muted:#5E6066;
+  --nia-accent:#1F2A5C;
+  --nia-line:#E2E2DE;
   --nia-card:#ffffff;
   --nia-radius:18px;
   --nia-nav-h:48px;
-  --nia-font:-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Segoe UI',system-ui,sans-serif;
+  --nia-font:var(--nia-font-calm);
 }
 html,body{
   background:var(--nia-canvas);
@@ -45,7 +45,7 @@ body.mesha-dark .header.header{
 }
 body.mesha-dark .header .brand,
 body.mesha-dark .header .brand:visited{
-  font-size:17px;font-weight:600;letter-spacing:-.02em;color:var(--nia-ink);
+  font-size:17px;font-weight:600;letter-spacing:-0.006em;color:var(--nia-ink);
 }
 body.mesha-dark .brand-logo{
   display:block;width:18px;height:18px;filter:none;
@@ -89,13 +89,13 @@ body.mesha-lang-open #content{
 }
 .mesha-wordmark{
   position:relative;z-index:1;margin:0;padding:48px 20px 8px;
-  font-size:17px;font-weight:600;color:var(--nia-ink);text-align:center;letter-spacing:-.02em;
+  font-size:17px;font-weight:600;color:var(--nia-ink);text-align:center;letter-spacing:-0.006em;
 }
 .mesha-lang-sheet{
   background:var(--nia-canvas);padding:12px 20px calc(24px + env(safe-area-inset-bottom));
   border-radius:0;margin-top:0;color:var(--nia-ink);
 }
-.mesha-lang-sheet h1{font-size:34px;font-weight:600;letter-spacing:-.03em;line-height:1.08;margin:8px 0 10px;color:var(--nia-ink)}
+.mesha-lang-sheet h1{font-size:34px;font-weight:600;letter-spacing:-0.009em;line-height:1.08;margin:8px 0 10px;color:var(--nia-ink)}
 .mesha-kicker{color:var(--nia-muted);letter-spacing:.12em}
 .mesha-lang-keep{color:var(--nia-muted);margin:0 0 18px}
 .mesha-lang-btn{
@@ -122,7 +122,7 @@ body.mesha-lang-open #content{
   padding:28px 24px 12px;background:var(--nia-canvas);text-align:center;color:var(--nia-ink);
 }
 .nia-home-copy h1, .mesha-desire-copy h1{
-  font-size:clamp(32px,8vw,48px);font-weight:600;line-height:1.06;letter-spacing:-.03em;
+  font-size:clamp(32px,8vw,48px);font-weight:600;line-height:1.06;letter-spacing:-0.009em;
   max-width:16ch;margin:8px auto 10px;color:var(--nia-ink);
 }
 .nia-home-sub, .mesha-desire-copy>p:not(.mesha-kicker){
@@ -132,9 +132,9 @@ body.mesha-lang-open #content{
 .nia-home-cta, .mesha-desire-cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .mesha-pill{border-radius:999px;min-height:44px;padding:0 20px;font-size:15px;font-weight:600;border:0}
 .mesha-pill-solid{background:var(--nia-accent);color:#fff}
-.mesha-pill-solid:hover:not(:disabled){background:#0077ed;color:#fff}
+.mesha-pill-solid:hover:not(:disabled){background:#1F2A5C;color:#fff}
 .mesha-pill-ghost{background:transparent;color:var(--nia-accent);box-shadow:inset 0 0 0 1.5px var(--nia-accent);border:0}
-.mesha-pill-ghost:hover:not(:disabled){background:rgba(0,102,204,.06)}
+.mesha-pill-ghost:hover:not(:disabled){background:rgba(31,42,92,.06)}
 .nia-home-photo-frame{
   width:min(920px,calc(100% - 32px));margin:8px auto 28px;padding:10px;
   background:var(--nia-band);border-radius:var(--nia-radius);box-sizing:border-box;
@@ -170,10 +170,10 @@ body.mesha-lang-open #content{
 }
 .nia-home-card-copy{display:flex;flex-direction:column;gap:6px;padding:0 4px;background:transparent}
 .nia-home-card .mesha-rail-name{
-  font-size:24px;font-weight:600;letter-spacing:-.03em;color:var(--nia-ink);line-height:1.15;text-align:left;
+  font-size:24px;font-weight:600;letter-spacing:-0.009em;color:var(--nia-ink);line-height:1.15;text-align:left;
 }
 .nia-home-card .mesha-rail-d{
-  font-size:15px;font-weight:400;letter-spacing:-.01em;color:var(--nia-muted);line-height:1.35;text-align:left;
+  font-size:15px;font-weight:400;letter-spacing:-0.003em;color:var(--nia-muted);line-height:1.35;text-align:left;
 }
 .nia-home-card-link{
   display:inline-block;margin-top:8px;font-size:15px;font-weight:600;color:var(--nia-accent);
@@ -188,7 +188,7 @@ body.mesha-dark .store-head{
   display:block;padding:18px 20px 8px;text-align:center;background:var(--nia-canvas);
 }
 body.mesha-dark .store-head h1{
-  font-size:34px;font-weight:600;letter-spacing:-.03em;color:var(--nia-ink);margin:0 0 8px;
+  font-size:34px;font-weight:600;letter-spacing:-0.009em;color:var(--nia-ink);margin:0 0 8px;
 }
 body.mesha-dark .store-head p,
 body.mesha-dark .nia-transfer-status{
@@ -243,7 +243,7 @@ body.mesha-dark button.quiet{color:var(--nia-accent);background:transparent;bord
 .send-plan-card input,
 .send-plan-card select,
 .save-search-label input{
-  background:#ffffff;color:#1d1d1f;border:1px solid var(--nia-line);
+  background:#ffffff;color:#17181C;border:1px solid var(--nia-line);
 }
 .send-plan-card button{background:var(--nia-accent);color:#fff;border:0}
 
@@ -269,7 +269,7 @@ body.mesha-dark .mesha-save-still img{
   display:block;width:100%;height:auto;max-height:120px;
   object-fit:contain;object-position:center;border-radius:10px;
 }
-body.mesha-dark .mesha-save-title{font-size:34px;font-weight:600;letter-spacing:-.03em;color:var(--nia-ink);margin:8px 0 10px}
+body.mesha-dark .mesha-save-title{font-size:34px;font-weight:600;letter-spacing:-0.009em;color:var(--nia-ink);margin:8px 0 10px}
 body.mesha-dark .mesha-save-sub{color:var(--nia-muted);max-width:28ch;margin:0 auto 16px}
 body.mesha-dark .mesha-save-rail{padding:0 16px 18px;gap:12px}
 body.mesha-dark .mesha-save-card{
@@ -324,7 +324,7 @@ body.mesha-dark main:has(.save-product-grid){
 }
 .save-makers-head{grid-column:1/-1}
 .save-makers-back{min-height:44px;padding:0;margin:0 0 4px}
-.save-makers-head h2{font-size:28px;font-weight:600;letter-spacing:-.03em;color:var(--nia-ink);margin:8px 0 6px}
+.save-makers-head h2{font-size:28px;font-weight:600;letter-spacing:-0.009em;color:var(--nia-ink);margin:8px 0 6px}
 .save-makers-head p{color:var(--nia-muted);font-size:15px;margin:0 0 16px;line-height:1.4}
 
 .save-product-card,
@@ -347,7 +347,7 @@ article.save-maker-card{
   padding:16px!important;
   background:#ffffff!important;
   color:var(--nia-ink);
-  border:1px solid var(--nia-line,#d2d2d7)!important;
+  border:1px solid var(--nia-line,#E2E2DE)!important;
   border-radius:18px!important;
   box-shadow:0 2px 10px rgba(0,0,0,.06);
   overflow:visible!important;
@@ -358,7 +358,7 @@ article.save-maker-card{
 .save-product-card.is-cheapest,
 .save-maker-card.is-cheapest{
   border:2px solid var(--nia-accent)!important;
-  box-shadow:0 0 0 4px rgba(0,102,204,.12);
+  box-shadow:0 0 0 4px rgba(31,42,92,.12);
 }
 
 /* Photo sits INSIDE the card on a light tile, never full-bleed, never cropped. */
@@ -373,7 +373,7 @@ article.save-maker-card{
   box-sizing:border-box;
   margin:0 0 12px;
   padding:22px!important;
-  background:#f5f5f7!important;
+  background:#F4F4F1!important;
   border-radius:14px;
   overflow:hidden;
 }
@@ -415,7 +415,7 @@ article.save-maker-card{
   margin:0;
   font-size:16px;
   font-weight:600;
-  letter-spacing:-.02em;
+  letter-spacing:-0.006em;
   color:var(--nia-ink);
   line-height:1.25;
 }
@@ -426,7 +426,7 @@ article.save-maker-card{
 }
 .save-maker-test{
   flex:0 0 auto;border:1px solid var(--nia-ink);color:var(--nia-ink);background:transparent;
-  border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.06em;padding:3px 8px;line-height:1.3;
+  border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.06em;padding:3px 8px;line-height:1.3;
 }
 .save-product-mill,
 .save-maker-name{
@@ -447,12 +447,12 @@ article.save-maker-card{
   display:block;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--nia-muted)
 }
 .save-maker-nia strong,.save-product-price strong{
-  display:block;font-size:20px;font-weight:600;letter-spacing:-.02em;color:var(--nia-ink)
+  display:block;font-size:20px;font-weight:600;letter-spacing:-0.006em;color:var(--nia-ink)
 }
 .save-maker-save,.save-product-save{color:var(--nia-keep,#1B7A4A)}
 .save-maker-save small,.save-product-save small{color:var(--nia-keep,#1B7A4A)}
 .save-maker-save strong,.save-product-save strong{
-  display:block;font-size:18px;font-weight:600;letter-spacing:-.02em;color:var(--nia-keep,#1B7A4A)
+  display:block;font-size:18px;font-weight:600;letter-spacing:-0.006em;color:var(--nia-keep,#1B7A4A)
 }
 .save-product-cta,
 .save-maker-cta{
@@ -547,14 +547,14 @@ body.mesha-dark .nest-search input,
 body.mesha-dark .phone-field,
 body.mesha-dark .phone-prefix{
   background:#ffffff;
-  color:#1d1d1f;
+  color:#17181C;
   border:1px solid var(--nia-line);
-  caret-color:#1d1d1f;
+  caret-color:#17181C;
 }
 body.mesha-dark label,
 body.mesha-dark .store-date,
 body.mesha-dark .nest-search{
-  color:#1d1d1f;
+  color:#17181C;
 }
 body.mesha-dark .store-date,
 body.mesha-dark .nest-search{

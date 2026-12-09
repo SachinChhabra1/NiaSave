@@ -22,7 +22,7 @@ for (const width of [320, 390, 760, 761, 960, 1280, 1440]) {
     const strapline = page.locator('.header .brand-strapline');
     await expect(strapline).toBeVisible();
     await expect(strapline).toHaveText('Spend LESS, send more.');
-    await expect(strapline.locator('.brand-less')).toHaveCSS('color', 'rgb(44, 88, 128)');
+    await expect(strapline.locator('.brand-less')).toHaveCSS('color', 'rgb(31, 42, 92)');
     if (width >= 761) {
       const header = await page.locator('.header').boundingBox();
       const content = await page.locator('#content').boundingBox();

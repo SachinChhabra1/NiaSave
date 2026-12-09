@@ -7,13 +7,13 @@ body .header,body.mesha-dark .header,body.mesha-dark .header.header{
   border-bottom:1px solid var(--nia-v2-color-line);color:var(--nia-v2-color-ink);z-index:40
 }
 body .header .brand,body.mesha-dark .header .brand,body.mesha-dark .header .brand:visited{
-  color:var(--nia-v2-color-primary);font-family:var(--nia-v2-font-sans);font-size:20px;font-weight:650;text-decoration:none
+  color:var(--nia-v2-color-primary);font-family:var(--nia-v2-font-sans);font-size:20px;font-weight:600;text-decoration:none
 }
 body .header{--nia-blue:var(--nia-v2-color-primary)}
 .header .brand{min-width:0}
 .header .brand-lockup{display:flex;min-width:0;flex-direction:column;align-items:flex-start;line-height:1.2}
 .header .brand-strapline{color:var(--nia-v2-color-muted);font-size:11px;font-weight:400;letter-spacing:0;white-space:normal}
-.header .brand-strapline .brand-less{color:var(--nia-blue);font-weight:700}
+.header .brand-strapline .brand-less{color:var(--nia-blue);font-weight:600}
 body.mesha-dark .header .brand-logo{display:block}
 .shell-heading{min-width:0;display:flex;align-items:center;justify-content:center;gap:var(--nia-v2-space-2);font-family:var(--nia-v2-font-sans)}
 #shell-greeting{margin:0;color:var(--nia-v2-color-ink);font-size:var(--nia-v2-type-body);font-weight:600;line-height:var(--nia-v2-leading-heading);overflow-wrap:anywhere}
@@ -32,10 +32,10 @@ body .member-shell #content,body.mesha-dark .member-shell #content{
   background:transparent;font-size:var(--nia-v2-type-sm);font-weight:600
 }
 .less-nav button .icon{width:24px;height:24px;stroke-width:1.5px}
-.less-nav button[aria-current="page"]{color:var(--nia-v2-color-primary);background:#E7EEF5}
+.less-nav button[aria-current="page"]{color:var(--nia-v2-color-primary);background:#F4F4F1}
 .less-nav button:focus-visible,.header .brand:focus-visible{outline:3px solid var(--nia-v2-color-primary);outline-offset:2px}
 .shell-offline-banner{
-  padding:var(--nia-v2-space-1) var(--nia-v2-space-2);background:#E7EEF5;color:var(--nia-v2-color-live);
+  padding:var(--nia-v2-space-1) var(--nia-v2-space-2);background:#F4F4F1;color:var(--nia-v2-color-live);
   font:500 var(--nia-v2-type-sm)/1.5 var(--nia-v2-font-sans);text-align:center;overflow-wrap:anywhere
 }
 .shell-offline-banner[hidden]{display:none!important}
@@ -119,12 +119,12 @@ body .member-shell #content,body.mesha-dark .member-shell #content{
 .money-honesty-wrap{display:inline-flex;flex-direction:column;align-items:flex-start;gap:var(--nia-v2-space-1);max-width:100%;min-width:0}
 .money-honesty-chip{display:inline-flex;align-items:center;min-height:32px;padding:4px var(--nia-v2-space-1);border-radius:var(--nia-v2-radius-pill);border:1px solid var(--nia-v2-color-line);background:var(--nia-v2-color-canvas);color:var(--nia-v2-color-live);font:600 var(--nia-v2-type-sm)/1.4 var(--nia-v2-font-sans);white-space:normal;text-align:left}
 .money-steps{list-style:none;margin:8px 0 0;padding:0;display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
-.money-steps li{display:inline-flex;align-items:center;gap:6px;color:#53616a}
-.money-steps li::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #a5b6d0;box-sizing:border-box}
-.money-steps li[data-step=done]{color:#172934}
-.money-steps li[data-step=done]::before{background:#0758d6;border-color:#0758d6}
-.money-steps li[data-step=now]{color:#0758d6;font-weight:700}
-.money-steps li[data-step=now]::before{border-color:#0758d6;box-shadow:inset 0 0 0 2px #fff;background:#0758d6}
+.money-steps li{display:inline-flex;align-items:center;gap:6px;color:#5E6066}
+.money-steps li::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #C9CEE0;box-sizing:border-box}
+.money-steps li[data-step=done]{color:#17181C}
+.money-steps li[data-step=done]::before{background:#1F2A5C;border-color:#1F2A5C}
+.money-steps li[data-step=now]{color:#1F2A5C;font-weight:600}
+.money-steps li[data-step=now]::before{border-color:#1F2A5C;box-shadow:inset 0 0 0 2px #fff;background:#1F2A5C}
 .money-steps li+li::after{content:none}
 .money-honesty-chip[data-money-state="reserved"]{border-color:var(--nia-v2-color-reserved);color:var(--nia-v2-color-reserved);background:var(--nia-v2-color-surface)}
 .money-honesty-chip[data-money-state="queued"]{border-style:dashed}
@@ -162,7 +162,7 @@ body .member-shell #content .shop-v2-canvas{max-width:720px;min-width:0;backgrou
 .shop-item{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:0}
 .shop-item-detail{display:grid;align-content:start;gap:var(--nia-v2-space-1);min-width:0;padding:12px}
 .shop-price-pair{display:grid;gap:4px;line-height:1.5}
-.shop-lowest{color:var(--nia-v2-color-primary);font-weight:650}
+.shop-lowest{color:var(--nia-v2-color-primary);font-weight:600}
 .shop-item button,.shop-catalogue [data-action="close-aisle"]{justify-self:start;border:1px solid var(--nia-v2-color-primary);border-radius:var(--nia-v2-radius-button);color:var(--nia-v2-color-primary);background:var(--nia-v2-color-surface);padding:var(--nia-v2-space-1)}
 .shop-bag-inline{display:block;min-width:0}
 .shop-bag-inline .mesha-bag{position:static;width:100%;height:auto;max-height:none;transform:none;box-sizing:border-box}
@@ -330,9 +330,9 @@ body .member-shell #content .shop-v2-canvas{max-width:720px;min-width:0;backgrou
 .earn-how-steps img[data-earn-step="2"]{object-position:center 40%}
 .earn-how-steps img[data-earn-step="3"]{object-position:center 30%}
 .earn-how-caption{display:flex;align-items:center;gap:10px;padding:12px;background:#fff}
-.earn-how-num{display:inline-flex;flex:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#2C5880;color:#fff;font-size:16px;font-weight:700;line-height:1}
-/* PRD 4.2 says 17px/600 #101828. The founder kept three sizes, so this caption is 16px. */
-.earn-how-line{display:block;min-width:0;padding:0;font-size:16px;font-weight:600;line-height:1.35;color:#101828}
+.earn-how-num{display:inline-flex;flex:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#1F2A5C;color:#fff;font-size:16px;font-weight:600;line-height:1}
+/* PRD 4.2 says 17px/600 #17181C. The founder kept three sizes, so this caption is 16px. */
+.earn-how-line{display:block;min-width:0;padding:0;font-size:16px;font-weight:600;line-height:1.35;color:#17181C}
 .earn-how-actions,.send-example-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .store-head .earn-how-actions{margin:12px 0 0;justify-content:center}
 body.mesha-dark .store-earn .store-head.store-task:has(.earn-how-actions){text-align:left;padding:20px 16px 8px}
@@ -340,7 +340,7 @@ body.mesha-dark .store-earn .store-head.store-task:has(.earn-how-actions) :is(h1
 body.mesha-dark .store-earn .store-head.store-task:has(.earn-how-actions) p{max-width:none;margin-left:0;margin-right:0}
 body.mesha-dark .store-head.store-task .earn-how-actions .primary{margin:0}
 .send-example{display:grid;gap:10px;margin:0 16px;padding:16px;border-radius:16px;background:#fff}
-.send-example-flag{margin:0;font-size:16px;font-weight:700;line-height:1.3}
+.send-example-flag{margin:0;font-size:16px;font-weight:600;line-height:1.3}
 .send-example img{display:block;width:100%;height:140px;object-fit:cover;border-radius:12px}
 .send-example ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .send-example li{display:flex;justify-content:space-between;gap:12px;font-size:16px;line-height:1.35}
@@ -370,44 +370,44 @@ body.mesha-dark .footer,
 body.mesha-dark .footer :is(a,button,span),
 body.mesha-dark .member-shell #content :is(small,.badge,label,.eyebrow,.home-tile-line,.shop-category small,.mesha-bag-note,.send-example-flag){font-size:14px!important}
 body.mesha-dark .footer,
-body.mesha-dark .member-shell #content :is(small,.badge,.mesha-bag-note,.home-tile-line){color:#1C3F5C}
+body.mesha-dark .member-shell #content :is(small,.badge,.mesha-bag-note,.home-tile-line){color:#151A33}
 body.mesha-dark .pause-note,
 body.mesha-dark .pause-note-line,
 body.mesha-dark .pause-note-more,
 body.mesha-dark .pause-note-more summary,
-body.mesha-dark .pause-note-full{font-size:16px!important;color:#1C3F5C}
+body.mesha-dark .pause-note-full{font-size:16px!important;color:#151A33}
 body.mesha-dark .member-shell [role="status"],
 body.mesha-dark .pillar-state,
 body.mesha-dark #sync-state,
-body.mesha-dark .nia-transfer-status{color:#1C3F5C}
-body.mesha-dark .member-shell #content .earn-how-line{font-size:16px!important;font-weight:600;color:#101828}
-body.mesha-dark .member-shell #content .earn-how-num{font-size:16px!important;font-weight:700;color:#fff}
+body.mesha-dark .nia-transfer-status{color:#151A33}
+body.mesha-dark .member-shell #content .earn-how-line{font-size:16px!important;font-weight:600;color:#17181C}
+body.mesha-dark .member-shell #content .earn-how-num{font-size:16px!important;font-weight:600;color:#fff}
 
 /* Public/member visual continuity. Presentation only: keep the member column,
    touch targets, notices, disabled controls and all journey markup intact. */
 body.mesha-dark{
-  --nia-v2-color-ink:#171719;--nia-v2-color-muted:#5b5d65;
-  --nia-v2-color-line:#dedee3;--nia-v2-color-canvas:#f5f5f7;
-  --nia-v2-color-primary:#0069ed;--nia-v2-color-surface:#fff;
-  color:#171719;background:#f5f5f7;
+  --nia-v2-color-ink:#17181C;--nia-v2-color-muted:#5b5d65;
+  --nia-v2-color-line:#E2E2DE;--nia-v2-color-canvas:#F4F4F1;
+  --nia-v2-color-primary:#1F2A5C;--nia-v2-color-surface:#fff;
+  color:#17181C;background:#F4F4F1;
 }
-body.mesha-dark .header{--nia-blue:#2c5880}
-body.mesha-dark .header .brand,body.mesha-dark header.header .brand-wordmark{color:#171719}
-body.mesha-dark .member-shell #content{background:#fff;color:#171719}
-body.mesha-dark .member-shell #content :is(h1,h2,h3){color:#171719;letter-spacing:-.025em}
+body.mesha-dark .header{--nia-blue:#1F2A5C}
+body.mesha-dark .header .brand,body.mesha-dark header.header .brand-wordmark{color:#17181C}
+body.mesha-dark .member-shell #content{background:#fff;color:#17181C}
+body.mesha-dark .member-shell #content :is(h1,h2,h3){color:#17181C;letter-spacing:-0.007em}
 body.mesha-dark .member-shell #content :is(p,small,.badge,.home-tile-line,.mesha-bag-note),
 body.mesha-dark :is(.pause-note,.pause-note-line,.pause-note-more,.pause-note-more summary,.pause-note-full),
 body.mesha-dark .member-shell [role="status"],body.mesha-dark .pillar-state,
-body.mesha-dark #sync-state,body.mesha-dark .nia-transfer-status{color:#50525b}
-body.mesha-dark .less-nav button[aria-current="page"]{background:#edf4ff;color:#0069ed}
+body.mesha-dark #sync-state,body.mesha-dark .nia-transfer-status{color:#5E6066}
+body.mesha-dark .less-nav button[aria-current="page"]{background:#EEF0F6;color:#1F2A5C}
 body.mesha-dark .header .header-tools .signin,
 body.mesha-dark .header .call-nia,body.mesha-dark .header .language-toggle{
   border-radius:10px!important;
 }
-body.mesha-dark header.header .header-tools .call-nia{background:#0069ed!important;color:#fff}
+body.mesha-dark header.header .header-tools .call-nia{background:#1F2A5C!important;color:#fff}
 body.mesha-dark .pause-note,body.mesha-dark .notice,
 body.mesha-dark .pillar-state,body.mesha-dark .picture-state{
-  background:#f5f5f7;border-color:#dedee3;border-radius:12px;box-shadow:none;
+  background:#F4F4F1;border-color:#E2E2DE;border-radius:12px;box-shadow:none;
 }
 body.mesha-dark #content .store-screen .store-head,
 body.mesha-dark #content .store-head.store-task{
@@ -418,59 +418,59 @@ body.mesha-dark #content .store-head h1{margin-bottom:8px}
 body.mesha-dark #content .store-head .primary{margin-left:0;margin-right:0;border-radius:10px}
 body.mesha-dark #content .store-head .earn-how-actions{justify-content:flex-start}
 body.mesha-dark #content .nest-grid:empty{display:none}
-body.mesha-dark #content .nest-search{margin:8px 16px 20px;padding:16px;border:1px solid #dedee3;border-radius:12px;background:#fafafa}
-body.mesha-dark #content :is(input,select,textarea){border-color:#d1d1d6;border-radius:8px;background:#fff;color:#171719}
+body.mesha-dark #content .nest-search{margin:8px 16px 20px;padding:16px;border:1px solid #E2E2DE;border-radius:12px;background:#fafafa}
+body.mesha-dark #content :is(input,select,textarea){border-color:#d1d1d6;border-radius:8px;background:#fff;color:#17181C}
 body.mesha-dark #content .earn-how-steps li{grid-template-columns:96px minmax(0,1fr);align-items:stretch;border-radius:12px}
 body.mesha-dark #content .earn-how-steps img{height:100%;min-height:112px;aspect-ratio:auto}
 body.mesha-dark #content .earn-how-caption{gap:8px;padding:12px;align-items:center}
-body.mesha-dark #content .earn-how-num{background:#0069ed;width:24px;height:24px}
-body.mesha-dark .member-shell #content .family-photo-empty{background:#f5f5f7;border-color:#d1d1d6;color:#50525b}
-body.mesha-dark .member-shell #content .family-photo-empty .family-photo-empty-word{color:#50525b}
-body.mesha-dark #content .family-photo-note{color:#50525b}
-body.mesha-dark #dialog{border:1px solid #dedee3;border-radius:16px;color:#171719;box-shadow:0 16px 64px #0003}
+body.mesha-dark #content .earn-how-num{background:#1F2A5C;width:24px;height:24px}
+body.mesha-dark .member-shell #content .family-photo-empty{background:#F4F4F1;border-color:#d1d1d6;color:#5E6066}
+body.mesha-dark .member-shell #content .family-photo-empty .family-photo-empty-word{color:#5E6066}
+body.mesha-dark #content .family-photo-note{color:#5E6066}
+body.mesha-dark #dialog{border:1px solid #E2E2DE;border-radius:16px;color:#17181C;box-shadow:0 16px 64px #0003}
 body.mesha-dark #dialog::backdrop{background:#17171980}
-body.mesha-dark #dialog :is(h1,h2,h3){color:#171719;letter-spacing:-.025em}
-body.mesha-dark #dialog :is(input,select){border:1px solid #d1d1d6;border-radius:8px;background:#fff;color:#171719}
-body.mesha-dark #dialog :is(.info,.notice){background:#f5f5f7;border-color:#dedee3;color:#50525b;border-radius:10px}
+body.mesha-dark #dialog :is(h1,h2,h3){color:#17181C;letter-spacing:-0.007em}
+body.mesha-dark #dialog :is(input,select){border:1px solid #d1d1d6;border-radius:8px;background:#fff;color:#17181C}
+body.mesha-dark #dialog :is(.info,.notice){background:#F4F4F1;border-color:#E2E2DE;color:#5E6066;border-radius:10px}
 body.mesha-dark #dialog .primary{border-radius:10px}
-body.mesha-dark .member-shell #content > .info{background:#f5f5f7;border-color:#dedee3;color:#50525b}
-body.mesha-dark :is(button,a,input,select,summary):focus-visible{outline:3px solid #0069ed;outline-offset:3px}
+body.mesha-dark .member-shell #content > .info{background:#F4F4F1;border-color:#E2E2DE;color:#5E6066}
+body.mesha-dark :is(button,a,input,select,summary):focus-visible{outline:3px solid #1F2A5C;outline-offset:3px}
 
 /* Member entry: the public site's paper, ink and blue, scoped to sign-in. */
-body.mesha-lang-open{background:#faf9f5}
+body.mesha-lang-open{background:#FFFFFF}
 body.mesha-lang-open main{max-width:480px;padding:0 24px}
-.mesha-lang{background:#faf9f5;min-height:100vh;padding-bottom:24px}
-.mesha-wordmark{padding:40px 0 28px;text-align:left;font-size:32px;letter-spacing:-1.5px;color:#172934}
-.mesha-wordmark span{color:#0758d6}
-.mesha-lang-sheet{padding:24px 0;background:transparent;border-top:1px solid #dedfd9}
-.mesha-lang-sheet .mesha-kicker{color:#0758d6;letter-spacing:1.6px;line-height:1.5}
-.mesha-lang-sheet h1{font:normal 44px/1.08 Georgia,'Times New Roman',serif;letter-spacing:-1.5px;color:#172934;margin:16px 0}
-.mesha-lang-keep{color:#53616a;max-width:32ch;font-size:16px;line-height:1.6;margin-bottom:24px}
+.mesha-lang{background:#FFFFFF;min-height:100vh;padding-bottom:24px}
+.mesha-wordmark{padding:40px 0 28px;text-align:left;font-size:32px;letter-spacing:-0.45px;color:#17181C}
+.mesha-wordmark span{color:#1F2A5C}
+.mesha-lang-sheet{padding:24px 0;background:transparent;border-top:1px solid #E2E2DE}
+.mesha-lang-sheet .mesha-kicker{color:#1F2A5C;letter-spacing:1.6px;line-height:1.5}
+.mesha-lang-sheet h1{font:normal 44px/1.08 Georgia,'Times New Roman',serif;letter-spacing:-0.45px;color:#17181C;margin:16px 0}
+.mesha-lang-keep{color:#5E6066;max-width:32ch;font-size:16px;line-height:1.6;margin-bottom:24px}
 .mesha-lang-list{gap:10px}
-.mesha-lang-btn{min-height:56px;padding:14px 18px;border:1px solid #dedfd9;border-radius:4px;background:#fff;text-align:left}
-.mesha-lang-btn span:last-child{color:#172934;font-weight:600}
-.mesha-lang-btn:hover:not(:disabled){background:#eaf0f8;border-color:#0758d6}
-.mesha-lang-btn:focus-visible{outline:3px solid #0758d6;outline-offset:3px}
-.mesha-lang-foot{color:#53616a;text-align:left;margin:24px 0 0;line-height:1.6}
-body.mesha-dark .page:has(.member-entry){background:#faf9f5;color:#172934;min-height:calc(100vh - 180px)}
-body.mesha-dark .member-entry{background:#fff;border:1px solid #dedfd9;border-radius:4px;padding:24px;gap:18px}
-body.mesha-dark .member-entry h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:#172934}
-body.mesha-dark .member-entry p{color:#53616a;line-height:1.6}
+.mesha-lang-btn{min-height:56px;padding:14px 18px;border:1px solid #E2E2DE;border-radius:4px;background:#fff;text-align:left}
+.mesha-lang-btn span:last-child{color:#17181C;font-weight:600}
+.mesha-lang-btn:hover:not(:disabled){background:#EEF0F6;border-color:#1F2A5C}
+.mesha-lang-btn:focus-visible{outline:3px solid #1F2A5C;outline-offset:3px}
+.mesha-lang-foot{color:#5E6066;text-align:left;margin:24px 0 0;line-height:1.6}
+body.mesha-dark .page:has(.member-entry){background:#FFFFFF;color:#17181C;min-height:calc(100vh - 180px)}
+body.mesha-dark .member-entry{background:#fff;border:1px solid #E2E2DE;border-radius:4px;padding:24px;gap:18px}
+body.mesha-dark .member-entry h2{font-family:var(--nia-font-calm);font-weight:400;color:#17181C}
+body.mesha-dark .member-entry p{color:#5E6066;line-height:1.6}
 body.mesha-dark .member-entry button{min-height:52px;border-radius:4px}
-body.mesha-dark .member-entry button.primary{background:#0758d6;color:#fff;border-color:#0758d6}
+body.mesha-dark .member-entry button.primary{background:#1F2A5C;color:#fff;border-color:#1F2A5C}
 body.mesha-lang-open #less-nav{display:none}
-body.mesha-lang-open .member-shell #content{padding:0 24px;background:#faf9f5}
-body.mesha-lang-open .mesha-lang-sheet h1{font-family:Georgia,'Times New Roman',serif!important;font-weight:400!important}
+body.mesha-lang-open .member-shell #content{padding:0 24px;background:#FFFFFF}
+body.mesha-lang-open .mesha-lang-sheet h1{font-family:var(--nia-font-calm)!important;font-weight:400!important}
 
 /* A dedicated sign-in sheet. Existing dialog and form hooks stay in place. */
 .auth-sheet-brand { display: none; }
 body:has(#dialog[open] [data-auth-step]),
 body:has(#dialog[open] [data-action="entry-retry"]) { overflow: hidden; }
 body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) {
-  --entry-ink: #172934;
-  --entry-muted: #53616a;
-  --entry-blue: #0758d6;
-  --entry-line: #dedfd9;
+  --entry-ink: #17181C;
+  --entry-muted: #5E6066;
+  --entry-blue: #1F2A5C;
+  --entry-line: #E2E2DE;
   width: 560px;
   max-width: calc(100vw - 48px);
   max-height: calc(100vh - 48px);
@@ -478,7 +478,7 @@ body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) 
   padding: 36px 48px;
   border: 1px solid var(--entry-line);
   border-radius: 6px;
-  background: #faf9f5;
+  background: #FFFFFF;
   color: var(--entry-ink);
   box-shadow: 0 24px 96px #17293433;
   overflow-y: auto;
@@ -499,22 +499,22 @@ body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) 
 body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) .auth-sheet-brand {
   display: block;
   font-size: 24px !important;
-  font-weight: 700;
-  letter-spacing: -1px;
+  font-weight:600;
+  letter-spacing: -0.3px;
   color: var(--entry-ink);
 }
 body.mesha-dark #dialog .auth-sheet-brand > span {
   font-size: inherit !important;
-  color: #0758d6;
+  color: #1F2A5C;
 }
 body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) .dialog-head h2 {
   grid-column: 1 / -1;
   grid-row: 2;
-  font-family: var(--nia-v2-font-sans) !important;
+  font-family:var(--nia-font-calm)!important;
   font-size: 24px !important;
-  font-weight: 700 !important;
+  font-weight:600 !important;
   line-height: 1.25;
-  letter-spacing: -.5px;
+  letter-spacing: -0.15px;
   color: var(--entry-ink);
 }
 body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) .icon-button {
@@ -540,7 +540,7 @@ body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) 
 :is(#dialog, .account-card) [data-auth-step] { order: 0; gap: 24px; }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] p {
   margin: 0;
-  color: #53616a;
+  color: #5E6066;
   line-height: 1.6;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-intro { margin-bottom: 4px; }
@@ -549,7 +549,7 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-steps {
   gap: 20px;
   padding: 0;
   margin: 4px 0 0;
-  color: #53616a;
+  color: #5E6066;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-steps li {
   display: flex;
@@ -557,7 +557,7 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-steps li {
   justify-content: flex-start;
   gap: 10px;
   padding: 0 0 16px;
-  border-bottom: 2px solid #dedfd9;
+  border-bottom: 2px solid #E2E2DE;
   text-align: left;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-step-number {
@@ -571,18 +571,18 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-step-number {
   font-variant-numeric: tabular-nums;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] [aria-current="step"] {
-  color: #0758d6;
-  border-color: #0758d6;
+  color: #1F2A5C;
+  border-color: #1F2A5C;
   font-weight: 600;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] [aria-current="step"] .auth-step-number {
-  background: #0758d6;
-  border-color: #0758d6;
+  background: #1F2A5C;
+  border-color: #1F2A5C;
   color: #fff;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] label {
   gap: 12px;
-  color: #172934;
+  color: #17181C;
   font-weight: 600;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] input {
@@ -592,14 +592,14 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] input {
   border: 1px solid #87949d;
   border-radius: 4px;
   background: #fff;
-  color: #172934;
+  color: #17181C;
   font-size: 24px !important;
   line-height: 1.25;
   font-weight: 400;
   font-variant-numeric: tabular-nums;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] input::placeholder {
-  color: #64717a;
+  color: #5E6066;
   opacity: 1;
   font-size: 20px;
   letter-spacing: 0;
@@ -613,7 +613,7 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .phone-field {
   background: #fff;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .phone-field:focus-within {
-  outline: 3px solid #0758d6;
+  outline: 3px solid #1F2A5C;
   outline-offset: 3px;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .phone-field input {
@@ -630,9 +630,9 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .phone-prefix {
   min-width: 68px;
   padding: 0 16px;
   border: 0;
-  border-right: 1px solid #dedfd9;
+  border-right: 1px solid #E2E2DE;
   background: #fff;
-  color: #172934;
+  color: #17181C;
   font-size: 24px !important;
   font-weight: 400;
 }
@@ -647,13 +647,13 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] button.primary,
 body.mesha-dark #dialog:has([data-action="entry-retry"]) button.primary {
   min-height: 56px;
   padding: 16px 20px;
-  border: 1px solid #0758d6;
+  border: 1px solid #1F2A5C;
   border-radius: 4px;
-  background: #0758d6;
+  background: #1F2A5C;
   color: #fff;
   font-weight: 600;
 }
-body.mesha-dark :is(#dialog, .account-card) [data-auth-step] button.primary:hover:not(:disabled) { background: #0648af; }
+body.mesha-dark :is(#dialog, .account-card) [data-auth-step] button.primary:hover:not(:disabled) { background: #18214A; }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] :is(.auth-text-link, .quiet) {
   justify-self: center;
   width: fit-content;
@@ -661,21 +661,21 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] :is(.auth-text-link
   padding: 8px 4px;
   border: 0;
   background: transparent;
-  color: #0758d6;
+  color: #1F2A5C;
   text-decoration: underline;
   text-underline-offset: 4px;
   font-weight: 400;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] button:disabled {
   opacity: 1;
-  background: #eaf0f8;
-  border-color: #a5b6d0;
-  color: #364e6e;
+  background: #EEF0F6;
+  border-color: #C9CEE0;
+  color: #18214A;
   cursor: wait;
 }
 :is(#dialog, .account-card) [data-auth-step] button.primary:disabled::after { content: ' …'; }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] :is(button,input):focus-visible {
-  outline: 3px solid #0758d6;
+  outline: 3px solid #1F2A5C;
   outline-offset: 3px;
 }
 body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .phone-field input:focus-visible { outline: none; }
@@ -693,21 +693,21 @@ body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-number-row {
   justify-content: space-between;
   gap: 12px;
   padding-bottom: 12px;
-  border-bottom: 1px solid #dedfd9;
+  border-bottom: 1px solid #E2E2DE;
 }
-body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-phone { color: #172934; font-weight: 600; }
+body.mesha-dark :is(#dialog, .account-card) [data-auth-step] .auth-phone { color: #17181C; font-weight: 600; }
 body.mesha-dark :is(#dialog:has([data-auth-step]), .account-card) .entry-language {
   order: 1;
   margin-top: 32px;
   padding-top: 24px;
-  border-top: 1px solid #dedfd9;
+  border-top: 1px solid #E2E2DE;
 }
 body.mesha-dark :is(#dialog:has([data-auth-step]), .account-card) .language-picker {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  color: #53616a;
+  color: #5E6066;
 }
 body.mesha-dark :is(#dialog:has([data-auth-step]), .account-card) .entry-language select {
   width: auto;
@@ -717,7 +717,7 @@ body.mesha-dark :is(#dialog:has([data-auth-step]), .account-card) .entry-languag
   border: 1px solid #a6afb2;
   border-radius: 4px;
   background-color: #fff;
-  color: #172934;
+  color: #17181C;
 }
 body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) [data-pilot-paused] {
   order: 2;
@@ -725,18 +725,18 @@ body.mesha-dark #dialog:has(:is([data-auth-step], [data-action="entry-retry"])) 
   margin: 24px 0 0;
   padding: 18px 0 0;
   border: 0;
-  border-top: 1px solid #dedfd9;
+  border-top: 1px solid #E2E2DE;
   border-radius: 0;
   background: transparent;
-  color: #53616a;
+  color: #5E6066;
 }
-body.mesha-dark #dialog:has([data-auth-step]) .pause-note p { color: #53616a; line-height: 1.6; }
+body.mesha-dark #dialog:has([data-auth-step]) .pause-note p { color: #5E6066; line-height: 1.6; }
 body.mesha-dark #dialog:has([data-auth-step]) .pause-note summary {
   display: flex;
   align-items: center;
   min-height: 48px;
   padding-block: 8px;
-  color: #0758d6;
+  color: #1F2A5C;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -773,51 +773,51 @@ body.mesha-dark #dialog:has([data-action="entry-retry"]) #dialog-body > .stack {
 body.mesha-dark #dialog:has([data-action="entry-retry"]) [role="status"] {
   margin: 0;
   padding: 20px;
-  border-left: 3px solid #a5b6d0;
-  background: #eaf0f8;
-  color: #364e6e;
+  border-left: 3px solid #C9CEE0;
+  background: #EEF0F6;
+  color: #18214A;
   line-height: 1.6;
 }
 body.mesha-dark #dialog:has([data-action="entry-retry"]) button:disabled {
   opacity: 1;
-  background: #eaf0f8;
-  border-color: #a5b6d0;
-  color: #364e6e;
+  background: #EEF0F6;
+  border-color: #C9CEE0;
+  color: #18214A;
 }
 
 /* Account uses the same light card, type and controls as the member auth sheet. */
 body.mesha-dark .account-card {
   padding: 28px 24px;
-  border: 1px solid #dedfd9;
+  border: 1px solid #E2E2DE;
   border-radius: 6px;
-  background: #faf9f5;
-  color: #172934;
+  background: #FFFFFF;
+  color: #17181C;
   gap: 24px;
 }
 body.mesha-dark .account-card h2 {
   margin: 0;
-  color: #172934;
-  font-family: var(--nia-v2-font-sans);
+  color: #17181C;
+  font-family:var(--nia-font-calm);
   font-size: 24px;
   line-height: 1.25;
-  font-weight: 700;
-  letter-spacing: -.5px;
+  font-weight:600;
+  letter-spacing: -0.15px;
 }
-.account-brand { font-size: 24px; font-weight: 700; letter-spacing: -1px; }
-.account-brand > span { color: #0758d6; }
+.account-brand { font-size: 24px; font-weight:600; letter-spacing: -0.3px; }
+.account-brand > span { color: #1F2A5C; }
 body.mesha-dark .account-card .auth-steps { flex-wrap: wrap; gap: 12px 20px; }
-.account-entry-links { display: flex; justify-content: center; gap: 24px; border-top: 1px solid #dedfd9; padding-top: 16px; }
+.account-entry-links { display: flex; justify-content: center; gap: 24px; border-top: 1px solid #E2E2DE; padding-top: 16px; }
 body.mesha-dark .account-card > .quiet,
 body.mesha-dark .account-entry-links button {
   min-height: 44px; padding: 8px 4px; border: 0; background: transparent;
-  color: #0758d6; font-size: 14px; text-decoration: underline; text-underline-offset: 4px;
+  color: #1F2A5C; font-size: 14px; text-decoration: underline; text-underline-offset: 4px;
 }
 body.mesha-dark .account-card .account-actions { display: grid; gap: 12px; }
 body.mesha-dark .account-card .account-actions button {
-  min-height: 56px; padding: 16px; border: 1px solid #dedfd9; border-radius: 4px;
-  background: #fff; color: #172934; text-align: left;
+  min-height: 56px; padding: 16px; border: 1px solid #E2E2DE; border-radius: 4px;
+  background: #fff; color: #17181C; text-align: left;
 }
-body.mesha-dark .account-card button:focus-visible { outline: 3px solid #0758d6; outline-offset: 3px; }
+body.mesha-dark .account-card button:focus-visible { outline: 3px solid #1F2A5C; outline-offset: 3px; }
 @media (max-width: 600px) {
   body.mesha-dark .account-card { padding: 24px 20px; }
 }
@@ -837,14 +837,14 @@ body.mesha-dark .member-shell #content .account-card button { box-shadow: none; 
    Entry cards and dialogs retain their existing CSS byte for byte. */
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)),
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(#commerce-ops#commerce-ops):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
-  --entry-paper: #faf9f5;
+  --entry-paper: #FFFFFF;
   --entry-surface: #ffffff;
-  --entry-ink: #172934;
-  --entry-muted: #53616a;
-  --entry-blue: #0758d6;
-  --entry-blue-hover: #0648af;
-  --entry-line: #dedfd9;
-  --entry-wash: #eaf0f8;
+  --entry-ink: #17181C;
+  --entry-muted: #5E6066;
+  --entry-blue: #1F2A5C;
+  --entry-blue-hover: #18214A;
+  --entry-line: #E2E2DE;
+  --entry-wash: #EEF0F6;
   --entry-input: #87949d;
   --entry-error-border: #ae3f2d;
   --entry-error-bg: #fff0eb;
@@ -872,13 +872,13 @@ body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(
   --nia-v2-color-live: var(--entry-blue);
   --nia-v2-color-shop: var(--entry-blue);
   --nia-v2-color-reserved: var(--entry-blue);
-  --nia-v2-font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --nia-v2-font-sans:var(--nia-font-calm);
   --nia-v2-radius-card: var(--entry-radius-card);
   --nia-v2-radius-button: var(--entry-radius-control);
   --nia-blue: var(--entry-blue);
   background: var(--entry-paper);
   color: var(--entry-ink);
-  font-family: var(--nia-v2-font-sans);
+  font-family:var(--nia-font-calm);
   color-scheme: light;
 }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))) :is(.member-shell, #commerce-ops#commerce-ops):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)),
@@ -893,14 +893,14 @@ body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesh
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content :is(.page, .store-screen, .save-shop-canvas, .home-dashboard):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
   width: 100%; max-width: none; min-width: 0; margin: 0; padding: 0;
   background: var(--entry-paper); color: var(--entry-ink);
-  font-family: var(--nia-v2-font-sans);
+  font-family:var(--nia-font-calm);
 }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content :is(.store-head, .service-intro, .home-title):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
   padding: 0; margin: 0 0 24px; background: transparent; color: var(--entry-ink);
 }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))) :is(#content#content, #commerce-ops#commerce-ops) :is(h1,h2,h3):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
-  color: var(--entry-ink); font-family: var(--nia-v2-font-sans);
-  font-weight: 600; text-transform: none; letter-spacing: -.02em;
+  color: var(--entry-ink); font-family:var(--nia-font-calm);
+  font-weight: 600; text-transform: none; letter-spacing: -0.006em;
   line-height: 1.25; overflow-wrap: anywhere;
 }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content h1:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-size: 28px; margin: 0 0 12px; }
@@ -1022,7 +1022,7 @@ body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesh
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) .header.header :is(button,.call-nia,.mesha-chip):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
   min-height: 44px; border: 1px solid var(--entry-line); border-radius: var(--entry-radius-card);
   background: var(--entry-surface); color: var(--entry-blue); box-shadow: none;
-  font-family: var(--nia-v2-font-sans);
+  font-family:var(--nia-font-calm);
 }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) .header.header .call-nia:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
   background: var(--entry-blue); color: var(--entry-surface); border-color: var(--entry-blue);
@@ -1048,7 +1048,7 @@ body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) .mesha-lang-sheet:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
   background: var(--entry-surface); color: var(--entry-ink); border-color: var(--entry-line); border-radius: var(--entry-radius-card);
 }
-body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) .mesha-lang :is(h1,h2,.mesha-wordmark):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-family: var(--nia-v2-font-sans); color: var(--entry-ink); }
+body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) .mesha-lang :is(h1,h2,.mesha-wordmark):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-family:var(--nia-font-calm); color: var(--entry-ink); }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))):has(.member-shell) header.header .header-tools .call-nia:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) {
   background: var(--entry-blue)!important; border-radius: var(--entry-radius-card)!important;
 }
@@ -1069,9 +1069,9 @@ body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesh
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content #send-plan-form:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { display: grid; gap: 16px; }
 
 /* Adapt the v0 page hierarchy to the existing compact member shell. */
-body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content h1:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.08; letter-spacing: -.04em; margin-bottom: 24px; }
+body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content h1:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-family:var(--nia-font-calm); font-weight: 500; font-size: 38px; line-height: 1.08; letter-spacing: -0.012em; margin-bottom: 24px; }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content .home-savings:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { background: var(--entry-wash); border-color: var(--entry-line); margin: 16px 0; padding: 20px; }
-body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content :is(.home-savings, .send-plan-card, .mesha-bag) h2:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 28px; }
+body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content :is(.home-savings, .send-plan-card, .mesha-bag) h2:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { font-family:var(--nia-font-calm); font-weight: 500; font-size: 28px; }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content :is(.home-tile-copy, .home-tile-label):where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { background: var(--entry-surface); }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))) :is(#content#content, #commerce-ops#commerce-ops) button:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { border-radius: var(--entry-radius-control); }
 body:where(:not(:has(.account-card.member-entry)):not(:has(#dialog[open]))).mesha-dark #content#content button.quiet:where(:not(.member-entry):not(.member-entry *):not(#dialog):not(#dialog *):not([data-auth-step]):not([data-auth-step] *)) { background: transparent; border-color: transparent; color: var(--entry-blue); text-decoration: underline; text-underline-offset: 4px; }

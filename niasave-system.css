@@ -1,17 +1,17 @@
 /* Nia Design System v2.1. Shared member tokens; surfaces adopt them in later PRs. */
 :root{
-  --nia-v2-color-primary:#2C5880;
-  --nia-v2-color-live:#1C3F5C;
-  --nia-v2-color-shop:#6A8CAE;
-  --nia-v2-color-earth:#8E6D45;
-  --nia-v2-color-reserved:#B85433;
-  --nia-v2-color-ink:#1C3F5C;
-  --nia-v2-color-muted:#46617B;
-  --nia-v2-color-line:#D7E2EC;
-  --nia-v2-color-canvas:#F5F8FB;
+  --nia-v2-color-primary:#1F2A5C;
+  --nia-v2-color-live:#151A33;
+  --nia-v2-color-shop:#5E6A8F;
+  --nia-v2-color-earth:#5E6066;
+  --nia-v2-color-reserved:#1F2A5C;
+  --nia-v2-color-ink:#151A33;
+  --nia-v2-color-muted:#5E6066;
+  --nia-v2-color-line:#E2E2DE;
+  --nia-v2-color-canvas:#F4F4F1;
   --nia-v2-color-surface:#FFFFFF;
   --nia-v2-color-on-primary:#FFFFFF;
-  --nia-v2-font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --nia-v2-font-sans:var(--nia-font-calm);
   --nia-v2-type-xs:12px;
   --nia-v2-type-sm:14px;
   --nia-v2-type-body:16px;
@@ -38,13 +38,13 @@
 
 /* NiaSave Apple Store system — light canvas. Presentation only. */
 :root{
-  --nia-ground-dark:#1d1d1f;
-  --nia-ground-light:#f5f5f7;
-  --nia-ink:#1d1d1f;
+  --nia-ground-dark:#17181C;
+  --nia-ground-light:#F4F4F1;
+  --nia-ink:#17181C;
   --nia-ink-on-dark:#FFFFFF;
-  --nia-muted:#6e6e73;
+  --nia-muted:#5E6066;
   --nia-muted-on-dark:#A6A6AD;
-  --nia-accent:#0066cc;
+  --nia-accent:#1F2A5C;
   --nia-accent-text:#FFFFFF;
   --nia-keep:#1B7A4A;
   --nia-radius:18px;
@@ -59,12 +59,12 @@
   --nia-touch:52px;
 }
 .nia-eyebrow{font-size:var(--nia-type-eyebrow);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--nia-muted)}
-.nia-display{font-size:var(--nia-type-display);font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0}
-.nia-section{font-size:var(--nia-type-section);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+.nia-display{font-size:var(--nia-type-display);font-weight:600;letter-spacing:-0.006em;line-height:1.05;margin:0}
+.nia-section{font-size:var(--nia-type-section);font-weight:600;letter-spacing:-0.006em;line-height:1.1;margin:0}
 .nia-card-title{font-size:var(--nia-type-card);font-weight:600;line-height:1.2;margin:0}
 .nia-body{font-size:var(--nia-type-body);font-weight:400;line-height:1.5}
 .nia-support{font-size:var(--nia-type-support);color:var(--nia-muted);line-height:1.45}
-.nia-keep{color:var(--nia-keep);font-weight:700}
+.nia-keep{color:var(--nia-keep);font-weight:600}
 .nia-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   min-height:var(--nia-touch);padding:0 22px;border-radius:999px;border:0;
@@ -75,7 +75,7 @@
 .nia-btn:active{transform:scale(.98)}
 .nia-skel{display:grid;gap:12px}
 .nia-skel-line,.nia-skel-card{
-  background:linear-gradient(90deg,#eceae6 0%,#f7f5f1 50%,#eceae6 100%);
+  background:linear-gradient(90deg,#E2E2DE 0%,#f7f5f1 50%,#E2E2DE 100%);
   background-size:200% 100%;animation:nia-skel 1.2s ease-in-out infinite;
   border-radius:12px
 }
@@ -89,7 +89,7 @@
   bottom:calc(84px + env(safe-area-inset-bottom));
   z-index:30;min-height:var(--nia-touch);padding:0 16px;
   border:0;border-radius:999px;background:var(--nia-accent);color:#fff;
-  font-size:15px;font-weight:600;box-shadow:0 8px 24px rgba(0,102,204,.25)
+  font-size:15px;font-weight:600;box-shadow:0 8px 24px rgba(31,42,92,.25)
 }
 @keyframes nia-skel{0%{background-position:100% 0}100%{background-position:-100% 0}}
 @keyframes nia-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -113,7 +113,7 @@
 [data-state] p{font-size:var(--nia-type-body);color:var(--nia-muted);margin:0 0 16px}
 .pack-blocked{color:var(--nia-muted);font-size:var(--nia-type-support);margin:8px 0 0}
 .nia-transfer-status{margin:8px 0 12px}
-.store-send .badge,.books-transfer .badge,.nia-transfer-status .badge{background:#E8E8ED;color:var(--nia-ink);font-size:var(--nia-type-support);padding:4px 10px;border-radius:999px;font-weight:600}
+.store-send .badge,.books-transfer .badge,.nia-transfer-status .badge{background:#E2E2DE;color:var(--nia-ink);font-size:var(--nia-type-support);padding:4px 10px;border-radius:999px;font-weight:600}
 button.add:disabled,button.primary:disabled{opacity:.45}
 @media (max-width:320px){
   :root{--nia-gutter:12px;--nia-type-display:32px;--nia-type-section:24px}
@@ -126,5 +126,5 @@ button.add:disabled,button.primary:disabled{opacity:.45}
   :root{--nia-gutter:32px;--nia-space-block:80px}
 }
 @media (prefers-contrast:more){
-  :root{--nia-ink:#000;--nia-accent:#003D82}
+  :root{--nia-ink:#000;--nia-accent:#151A33}
 }

@@ -23,12 +23,12 @@ export function memberProducts(catalogue){
 }
 export function shopSourceCopy(owner){
   return owner==='niasave'?{
-    heading:'Browse essentials from NiaSave',loading:'Loading the NiaSave list',ready:'NiaSave list of things to buy',
+    heading:'Browse essentials from Nia',loading:'Loading the Nia list',ready:'Nia list of things to buy',
     missing:'The list of things is not here.',empty:'No essentials are available to reserve for your location right now.',
     photo:'Photo not available',unit:'Unit price not recorded',
     categories:'These products have no category assigned.',
     ranking:'',
-    review:'Final price and availability are checked by NiaSave at review.',
+    review:'Final price and availability are checked by Nia at review.',
   }:{
     heading:'Rice, atta, oil at low prices',loading:'Loading things to buy',ready:'List of things to buy',
     missing:'The list of things did not load.',empty:'Nothing to buy here.',

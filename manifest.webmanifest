@@ -1,6 +1,6 @@
 {
-  "name": "NiaSave",
-  "short_name": "NiaSave",
+  "name": "Nia",
+  "short_name": "Nia",
   "description": "Shop essentials. Keep more for home.",
   "start_url": "/?tab=save",
   "scope": "/",
